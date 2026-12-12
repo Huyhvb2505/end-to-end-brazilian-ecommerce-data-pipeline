@@ -1,5 +1,5 @@
 with generated_dates as (
-    {{ dbt_date.get_date_dimension("2016-01-01", "2018-12-31") }}
+    {{ dbt_date.get_date_dimension("2017-01-01", "2018-08-01") }}
 )
 select
     date_day as full_date,

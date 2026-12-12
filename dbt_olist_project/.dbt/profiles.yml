@@ -4,7 +4,7 @@ dbt_olist_project:
     dev:
       type: postgres
       threads: 4
-      host: postgres-dw
+      host: localhost
       port: 5432
       user: de_user
       pass: de_secure_password_2026

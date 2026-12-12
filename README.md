@@ -16,7 +16,7 @@ The pipeline follows the **Medallion Architecture (Bronze $\rightarrow$ Silver $
 
 * **Orchestration:** Apache Airflow (Task scheduling & DAG management).
 * **Storage (Data Lake):** MinIO (S3-compatible Object Storage for Raw data).
-* **Database (Data Warehouse):** PostgreSQL[cite: 4, 5].
+* **Database (Data Warehouse):** PostgreSQL.
 * **Transformation & Testing:** dbt Core (SQL-based modular transformations & data quality testing).
 * **Environment:** Docker & Docker Compose (Containerized infrastructure).
 * **Business Intelligence:** Microsoft Power BI.
