@@ -22,6 +22,7 @@ select
     COALESCE(p.boleto,0) as boleto,
     COALESCE(p.debit_card,0) as debit_card,
     COALESCE(p.voucher,0) as voucher,
+    p.max_payment_installments as payment_installments,
     o.order_date,
     o.approved_date,
     o.delivered_date,
