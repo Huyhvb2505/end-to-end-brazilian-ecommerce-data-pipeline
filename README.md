@@ -9,7 +9,7 @@
 **Scope:** delivered orders only, January 2017 to July 2018.
 
 ### Overview
-![Overview](dashboard/image/overview_ecommerce_dashboard.png.png)
+![Overview](dashboard/image/overview_ecommerce_dashboard.png)
 
 ### Revenue
 ![Revenue](dashboard/image/revenue_ecommerce_dashboard.png)
