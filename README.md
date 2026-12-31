@@ -38,22 +38,21 @@
 
 **Revenue**
 - Growth in 2017 came from more orders, while AOV stayed roughly flat.
-- The small increase from Q1 2018 to Q2 2018 came from a higher AOV offsetting fewer orders.
 - Three states lead revenue: SP (37.8%), RJ (13.4%), MG (11.8%).
-- Only about 3% of customers ordered more than once.
+
 
 **Delivery**
 - On-time rate dropped in Nov 2017 (~88%), Feb 2018 (~86%) and Mar 2018 (~81%).
 - Late orders account for 933K in revenue (~7.6%); 47% of it comes from orders 8 or more days late.
-- RJ is the priority: a ~12.5% late rate on 11,587 orders, about a quarter of all late orders. MA has a higher rate (~18%) but only 684 orders.
-- Same-state orders (seller and customer) take 8.1 days on average, cross-state orders 15.4 days; late rates are ~4% and ~8%. Orders with sellers in both groups are excluded.
+- RJ is the priority: a ~12.5% late rate on the second-largest revenue state. MA is higher (~18%) but its revenue is far smaller.
+
 
 **Payments**
 - Credit card is 78% of payment value.
 - 67% of card orders use installments, 37% use 4 or more, and the average is 3.5.
 - AOV rises with installments: 83 (1), 114 (2-3), 156 (4-6), 301 (7+).
 - The share of 7+ installments grows from ~1% for orders under 50 to ~63% for orders of 500 and above.
-- 4+ installments are most common in `watches_gifts` (~54%) and `bed_bath_table` (~51%).
+- Among the top 10 categories by orders, 4+ installments are most common in watches_gifts (~54%) and bed_bath_table (~51%).
 
 ---
 
